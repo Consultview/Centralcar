@@ -1,0 +1,121 @@
+/* ==========================
+   HOME
+   ========================== */
+
+.home-layout{
+    display:flex;
+    width:100%;
+    min-height:100vh;
+    background:#f5f7fb;
+}
+
+.home-container{
+    flex:1;
+    padding:25px;
+}
+
+/* ==========================
+   HEADER
+   ========================== */
+
+.home-header{
+    margin-bottom:30px;
+}
+
+.home-header h2{
+    font-size:25px;
+    color:#111827;
+    margin-bottom:5px;
+}
+
+.home-header span{
+    color:#6b7280;
+    font-size:15px;
+}
+
+/* ==========================
+   GRID
+   ========================= */
+
+.home-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+    gap:20px;
+}
+
+/* ==========================
+   CARD
+   ========================== */
+
+.home-card{
+    background:#fff;
+    border-radius:16px;
+    padding:30px 20px;
+    text-decoration:none;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    transition:.25s;
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+}
+
+.home-card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+/* ==========================
+   TÍTULO
+   ========================== */
+
+.home-card-title{
+    font-size:28px;
+    font-weight:700;
+    color:#111827;
+    text-align:center;
+    margin-bottom:18px;
+}
+
+/* ==========================
+   LINHA
+   ========================== */
+
+.home-card-line{
+    width:45px;
+    height:5px;
+    border-radius:50px;
+}
+
+/* ==========================
+   RESPONSIVO
+   ========================== */
+
+@media(max-width:768px){
+    .home-container{
+        padding:15px;
+    }
+
+    .home-grid{
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .home-card{
+        padding:25px 15px;
+    }
+
+    .home-card-title{
+        font-size:25px;
+    }
+}
+
+@media(max-width:420px){
+    .home-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .home-header h2{
+        font-size:24px;
+    }
+}

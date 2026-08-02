@@ -1,0 +1,43 @@
+/* CONTAINER PRINCIPAL DA TELA */
+.lavagens-container { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f8fafc; padding: 24px; min-height: 100vh; display: flex; flex-direction: column; gap: 24px; box-sizing: border-box; }
+.status-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; }
+.card-status { background-color: white; padding: 16px 20px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); display: flex; flex-direction: column; gap: 6px; border-bottom: 4px solid transparent; transition: all 0.2s ease; }
+.card-status:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); }
+.card-status span { font-size: 13px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; }
+.card-status strong { font-size: 32px; color: #0f172a; font-weight: 700; }
+.menu-card-layout { background-color: white; padding: 24px; border-radius: 16px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05); display: flex; flex-direction: column; gap: 20px; }
+.menu-card-layout h3 { margin: 0; color: #1e3a8a; font-size: 18px; font-weight: 600; }
+.indicator-line.line-green { height: 3px; background-color: #10b981; border-radius: 2px; width: 100%; }
+.fila-container { display: flex; flex-direction: column; gap: 16px; }
+
+/* ESTRUTURA DO CARD DE ATIVIDADES */
+.item-fila { display: flex; justify-content: space-between; align-items: flex-start; padding: 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02); transition: all 0.2s ease; flex-wrap: wrap; gap: 24px; }
+.item-fila:hover { box-shadow: 0 4px 8px rgba(0, 0, 0, 0.04); border-color: #cbd5e1; }
+
+/* DADOS MAIORES E MAIS NÍTIDOS PARA QUEM USA ÓCULOS */
+.veiculo-info { display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 280px; }
+.veiculo-info strong { font-size: 22px; color: #0f172a; letter-spacing: 0.3px; display: block; margin-bottom: 2px; }
+.veiculo-info span { font-size: 17px; color: #334155; font-weight: 500; display: block; line-height: 1.4; }
+.veiculo-info span button { margin-left: 8px; transition: transform 0.1s ease; }
+.veiculo-info span button:hover { transform: scale(1.2); }
+.veiculo-info small { font-size: 14px; color: #64748b; margin-top: 4px; display: block; }
+
+/* CONTAINER DO STATUS E BOTÕES OPERACIONAIS */
+.operacoes-botoes-container { display: flex; flex-direction: column; align-items: center; gap: 12px; min-width: 100%; }
+@media (min-width: 768px) { .operacoes-botoes-container { min-width: 320px; align-items: flex-end; } }
+.operacoes-botoes-container > style-aux { display: flex; align-items: center; gap: 8px; }
+.operacoes-botoes-container div { display: flex; gap: 4px; width: 100%; }
+.btn-acao-fila { flex: 1; padding: 9px 10px; font-size: 13px; font-weight: 600; border-radius: 6px; cursor: pointer; background-color: white; border: 1px solid #cbd5e1; color: #475569; transition: all 0.15s ease; }
+.btn-acao-fila:hover { border-color: #2563eb; color: #2563eb; background-color: #f8fafc; }
+.btn-acao-fila[style*="background-color: rgb(226, 232, 240)"] { background-color: #2563eb !important; color: white !important; border-color: #2563eb !important; }
+.btn-acao-fila[style*="background-color: rgb(220, 252, 231)"] { background-color: #10b981 !important; color: white !important; border-color: #10b981 !important; }
+.btn-acao-fila[style*="background-color: rgb(254, 226, 226)"] { background-color: #64748b !important; color: white !important; border-color: #64748b !important; }
+
+/* O RETÂNGULO DO STATUS VIROU UMA BANDEIRA MAIS LARGA E IMPONENTE */
+.status-badge { display: inline-block; padding: 10px 24px; border-radius: 6px; font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; text-align: center; min-width: 150px; box-shadow: 0 2px 4px rgba(0,0,0,0.03); }
+
+/* MANTIDOS OS PADRÕES DE CORES ORIGINAIS DO SEU PROJETO */
+.status-aguardando { border-left: 6px solid #2563eb; } .status-aguardando .status-badge { background-color: #2563eb; color: #ffffff; }
+.status-lavagem { border-left: 6px solid #f59e0b; } .status-lavagem .status-badge { background-color: #f59e0b; color: #ffffff; }
+.status-pronto { border-left: 6px solid #10b981; } .status-pronto .status-badge { background-color: #10b981; color: #ffffff; }
+.status-entregue { border-left: 6px solid #64748b; } .status-entregue .status-badge { background-color: #64748b; color: #ffffff; }

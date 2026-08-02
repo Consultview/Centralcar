@@ -1,0 +1,51 @@
+/* CONTAINER PRINCIPAL E GRID SUPERIOR */
+.lavagens-container { font-family: 'Segoe UI', Roboto, sans-serif; background-color: #f8fafc; padding: 24px; min-height: 100vh; display: flex; flex-direction: column; gap: 24px; box-sizing: border-box; }
+.status-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; }
+.card-status { background-color: white; padding: 16px 20px; border-radius: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 6px; border-bottom: 4px solid transparent; transition: all 0.2s ease; }
+.card-status:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+.card-status span { font-size: 13px; font-weight: 600; color: #64748b; text-transform: uppercase; letter-spacing: 0.5px; }
+.card-status strong { font-size: 32px; color: #0f172a; font-weight: 700; }
+
+/* LAYOUT E ESTRUTURA DOS CARDS DE VEÍCULOS */
+.menu-card-layout { background-color: white; padding: 24px; border-radius: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); display: flex; flex-direction: column; gap: 20px; }
+.menu-card-layout h3 { margin: 0; color: #1e3a8a; font-size: 18px; font-weight: 600; }
+.indicator-line.line-green { height: 3px; background-color: #10b981; border-radius: 2px; width: 100%; }
+.fila-container { display: flex; flex-direction: column; gap: 16px; }
+.item-fila { display: flex; justify-content: space-between; align-items: center; padding: 22px; background-color: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 1px 2px rgba(0,0,0,0.02); transition: all 0.2s ease; flex-wrap: wrap; gap: 24px; }
+.item-fila:hover { box-shadow: 0 4px 8px rgba(0,0,0,0.04); border-color: #cbd5e1; }
+
+/* INFORMAÇÕES DO VEÍCULO (LEITURA AMPLIADA E NÍTIDA) */
+.veiculo-info { display: flex; flex-direction: column; gap: 8px; flex: 1; min-width: 280px; }
+.veiculo-info strong { font-size: 22px; color: #0f172a; letter-spacing: 0.3px; display: block; margin-bottom: 2px; }
+.veiculo-info span { font-size: 17px; color: #334155; font-weight: 500; display: block; line-height: 1.4; }
+.veiculo-info small { font-size: 14px; color: #64748b; margin-top: 4px; display: block; }
+
+/* CONTAINER DO BADGE E AS CORES ESPECÍFICAS DA ESTEIRA */
+.operacoes-botoes-container { display: flex; align-items: center; justify-content: center; min-width: 100%; }
+@media (min-width: 768px) { .operacoes-botoes-container { min-width: 180px; justify-content: flex-end; } }
+.status-badge { display: inline-block; padding: 10px 24px; border-radius: 6px; font-size: 15px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.8px; text-align: center; min-width: 140px; box-shadow: 0 2px 4px rgba(0,0,0,0.03); color: #ffffff; }
+
+/* BORDAS E CORES DO EMBLEMA PARA CADA ETAPA DO LAVA-JATO */
+.item-fila.status-aguardando { border-left: 6px solid #2563eb; }
+.item-fila.status-aguardando .status-badge { background-color: #2563eb; }
+
+.item-fila.status-lavagem { border-left: 6px solid #0284c7; }
+.item-fila.status-lavagem .status-badge { background-color: #0284c7; }
+
+.item-fila.status-aspiracao { border-left: 6px solid #7c3aed; }
+.item-fila.status-aspiracao .status-badge { background-color: #7c3aed; }
+
+.item-fila.status-acabamento { border-left: 6px solid #db2777; }
+.item-fila.status-acabamento .status-badge { background-color: #db2777; }
+
+.item-fila.status-pronto { border-left: 6px solid #16a34a; }
+.item-fila.status-pronto .status-badge { background-color: #16a34a; }
+
+.item-fila.status-entregue { border-left: 6px solid #059669; }
+.item-fila.status-entregue .status-badge { background-color: #059669; }
+
+.item-fila.status-cancelado { border-left: 6px solid #ef4444; }
+.item-fila.status-cancelado .status-badge { background-color: #ef4444; }
+
+.item-fila.status-padrao { border-left: 6px solid #64748b; }
+.item-fila.status-padrao .status-badge { background-color: #64748b; }
