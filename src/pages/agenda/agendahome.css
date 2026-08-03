@@ -1,0 +1,219 @@
+.agenda-container {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f6f9;
+  padding: 25px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+}
+
+.agenda-titulo-principal {
+  margin: 0;
+  fontSize: 26px;
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+.agenda-grid-principal {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.agenda-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.agenda-titulo-card {
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 8px;
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.agenda-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.agenda-input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.agenda-input:focus {
+  border-color: #2563eb;
+}
+
+.agenda-grid-horarios {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(65px, 1fr));
+  gap: 8px;
+}
+
+.agenda-btn-horario {
+  padding: 12px 2px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: bold;
+  transition: transform 0.1s;
+}
+
+.agenda-lista-scroll {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 550px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.agenda-item-agendado {
+  padding: 14px;
+  border-left: 5px solid #2563eb;
+  background-color: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-right: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  border-radius: 0 6px 6px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.agenda-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+  background-color: #e0f2fe;
+  color: #0369a1;
+  width: fit-content;
+}
+
+.agenda-btn-cancelar {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #ef4444;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background-color 0.2s;
+}
+
+.agenda-btn-cancelar:hover {
+  background-color: #dc2626;
+}
+
+/* MODAL STYLES */
+.agenda-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(3px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.agenda-modal-content {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.agenda-modal-fechar {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  border: none;
+  background: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #6b7280;
+  font-weight: bold;
+}
+
+.agenda-container-servicos {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 150px;
+  overflow-y: auto;
+  border: 1px solid #e5e7eb;
+  padding: 6px;
+  border-radius: 8px;
+}
+
+.agenda-item-servico {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 1px solid #f3f4f6;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.agenda-total-box {
+  padding: 8px;
+  background-color: #f3f4f6;
+  border-radius: 6px;
+  text-align: right;
+  font-size: 13px;
+}
+
+.agenda-btn-confirmar {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background-color: #16a34a;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-top: 5px;
+  transition: background-color 0.2s;
+}
+
+.agenda-btn-confirmar:hover {
+  background-color: #15803d;
+}
